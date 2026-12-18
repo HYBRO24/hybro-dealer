@@ -1,0 +1,240 @@
+{
+  "currency": "UAH",
+  "price_type": "retail",
+  "note": "Роздрібні ціни HYBRO, однакові з ПДВ і без. Дилерські знижки сюди не входять.",
+  "source": "https://hybro24.github.io/hybro-dealer/",
+  "sections": [
+    {
+      "key": "kitchen",
+      "title": "HYBRO Kitchen — 1K",
+      "description": "620×300×8 мм · Сатинове скло · Перша літера — колір скла (W біле / B чорне / G сіре), друга — рейлінг (S сатин / B чорний)",
+      "items": [
+        {
+          "name": "HYBRO S 1K BS",
+          "price": 9990
+        },
+        {
+          "name": "HYBRO S 1K BB",
+          "price": 10290
+        },
+        {
+          "name": "HYBRO S 1K WS",
+          "price": 10590
+        },
+        {
+          "name": "HYBRO S 1K WB",
+          "price": 10890
+        },
+        {
+          "name": "HYBRO S 1K GS",
+          "price": 9990
+        },
+        {
+          "name": "HYBRO S 1K GB",
+          "price": 10290
+        }
+      ]
+    },
+    {
+      "key": "1l",
+      "title": "HYBRO 1L",
+      "description": "620×300×8 мм · Сатинове скло",
+      "items": [
+        {
+          "name": "HYBRO S 1L BS",
+          "price": 9890
+        },
+        {
+          "name": "HYBRO S 1L BB",
+          "price": 10190
+        },
+        {
+          "name": "HYBRO S 1L WS",
+          "price": 10490
+        },
+        {
+          "name": "HYBRO S 1L WB",
+          "price": 10790
+        },
+        {
+          "name": "HYBRO S 1L GS",
+          "price": 9890
+        },
+        {
+          "name": "HYBRO S 1L GB",
+          "price": 10190
+        }
+      ]
+    },
+    {
+      "key": "2m",
+      "title": "HYBRO 2M",
+      "description": "470×900×8 мм · Сатинове скло",
+      "items": [
+        {
+          "name": "HYBRO S 2M BS",
+          "price": 16090
+        },
+        {
+          "name": "HYBRO S 2M BB",
+          "price": 16590
+        },
+        {
+          "name": "HYBRO S 2M WS",
+          "price": 17290
+        },
+        {
+          "name": "HYBRO S 2M WB",
+          "price": 17790
+        },
+        {
+          "name": "HYBRO S 2M GS",
+          "price": 16090
+        },
+        {
+          "name": "HYBRO S 2M GB",
+          "price": 16590
+        }
+      ]
+    },
+    {
+      "key": "3m",
+      "title": "HYBRO 3M",
+      "description": "470×1200×8 мм · Сатинове скло",
+      "items": [
+        {
+          "name": "HYBRO S 3M BS",
+          "price": 23590
+        },
+        {
+          "name": "HYBRO S 3M BB",
+          "price": 24340
+        },
+        {
+          "name": "HYBRO S 3M WS",
+          "price": 25290
+        },
+        {
+          "name": "HYBRO S 3M WB",
+          "price": 26040
+        },
+        {
+          "name": "HYBRO S 3M GS",
+          "price": 23590
+        },
+        {
+          "name": "HYBRO S 3M GB",
+          "price": 24340
+        }
+      ]
+    },
+    {
+      "key": "trymach",
+      "title": "Тримач HYBRO",
+      "description": "Тримачі для рушників · 300 / 450 / 600 мм",
+      "items": [
+        {
+          "name": "Тримач HYBRO SS 300",
+          "price": 1250
+        },
+        {
+          "name": "Тримач HYBRO SB 300",
+          "price": 1290
+        },
+        {
+          "name": "Тримач HYBRO MS 450",
+          "price": 1630
+        },
+        {
+          "name": "Тримач HYBRO MB 450",
+          "price": 1690
+        },
+        {
+          "name": "Тримач HYBRO LS 600",
+          "price": 2110
+        },
+        {
+          "name": "Тримач HYBRO LB 600",
+          "price": 2190
+        }
+      ]
+    },
+    {
+      "key": "hachok",
+      "title": "Гачок HYBRO",
+      "description": "60×25×10 мм · Гачки для рушників",
+      "items": [
+        {
+          "name": "Гачок HYBRO S",
+          "price": 490
+        },
+        {
+          "name": "Гачок HYBRO B",
+          "price": 510
+        }
+      ]
+    },
+    {
+      "key": "hybrid",
+      "title": "HYBRID",
+      "description": "Керамічна панель опалення · W — біла / B — чорна",
+      "items": [
+        {
+          "name": "HYBRID 375 W",
+          "price": 4990
+        },
+        {
+          "name": "HYBRID 375 B",
+          "price": 5390
+        },
+        {
+          "name": "HYBRID 420 W",
+          "price": 6330
+        },
+        {
+          "name": "HYBRID 420 B",
+          "price": 6730
+        },
+        {
+          "name": "HYBRID 550 W",
+          "price": 8090
+        },
+        {
+          "name": "HYBRID 550 B",
+          "price": 8490
+        }
+      ]
+    },
+    {
+      "key": "hybridc",
+      "title": "HYBRID C",
+      "description": "Керамічна панель опалення · W — біла / B — чорна",
+      "items": [
+        {
+          "name": "HYBRID C 450 W",
+          "price": 5990
+        },
+        {
+          "name": "HYBRID C 450 B",
+          "price": 6390
+        },
+        {
+          "name": "HYBRID C 600 W",
+          "price": 7390
+        },
+        {
+          "name": "HYBRID C 600 B",
+          "price": 7790
+        },
+        {
+          "name": "HYBRID C 900 W",
+          "price": 9590
+        },
+        {
+          "name": "HYBRID C 900 B",
+          "price": 9990
+        }
+      ]
+    }
+  ]
+}

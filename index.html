@@ -162,24 +162,9 @@ const tiers=[
 ];
 const SITE_URL='https://hybro24.github.io/hybro-dealer';
 
-const sections=[
-  {key:'kitchen',title:'HYBRO Kitchen — 1K',sub:'620×300×8 мм · Сатинове скло · Перша літера — колір скла (W біле / B чорне / G сіре), друга — рейлінг (S сатин / B чорний)',
-   rows:[['HYBRO S 1K BS',9990],['HYBRO S 1K BB',10290],['HYBRO S 1K WS',10590],['HYBRO S 1K WB',10890],['HYBRO S 1K GS',9990],['HYBRO S 1K GB',10290]]},
-  {key:'1l',title:'HYBRO 1L',sub:'620×300×8 мм · Сатинове скло',
-   rows:[['HYBRO S 1L BS',9890],['HYBRO S 1L BB',10190],['HYBRO S 1L WS',10490],['HYBRO S 1L WB',10790],['HYBRO S 1L GS',9890],['HYBRO S 1L GB',10190]]},
-  {key:'2m',title:'HYBRO 2M',sub:'470×900×8 мм · Сатинове скло',
-   rows:[['HYBRO S 2M BS',16090],['HYBRO S 2M BB',16590],['HYBRO S 2M WS',17290],['HYBRO S 2M WB',17790],['HYBRO S 2M GS',16090],['HYBRO S 2M GB',16590]]},
-  {key:'3m',title:'HYBRO 3M',sub:'470×1200×8 мм · Сатинове скло',
-   rows:[['HYBRO S 3M BS',23590],['HYBRO S 3M BB',24340],['HYBRO S 3M WS',25290],['HYBRO S 3M WB',26040],['HYBRO S 3M GS',23590],['HYBRO S 3M GB',24340]]},
-  {key:'trymach',title:'Тримач HYBRO',sub:'Тримачі для рушників · 300 / 450 / 600 мм',
-   rows:[['Тримач HYBRO SS 300',1250],['Тримач HYBRO SB 300',1290],['Тримач HYBRO MS 450',1630],['Тримач HYBRO MB 450',1690],['Тримач HYBRO LS 600',2110],['Тримач HYBRO LB 600',2190]]},
-  {key:'hachok',title:'Гачок HYBRO',sub:'60×25×10 мм · Гачки для рушників',
-   rows:[['Гачок HYBRO S',490],['Гачок HYBRO B',510]]},
-  {key:'hybrid',title:'HYBRID',sub:'Керамічна панель опалення · W — біла / B — чорна',
-   rows:[['HYBRID 375 W',4990],['HYBRID 375 B',5390],['HYBRID 420 W',6330],['HYBRID 420 B',6730],['HYBRID 550 W',8090],['HYBRID 550 B',8490]]},
-  {key:'hybridc',title:'HYBRID C',sub:'Керамічна панель опалення · W — біла / B — чорна',
-   rows:[['HYBRID C 450 W',5990],['HYBRID C 450 B',6390],['HYBRID C 600 W',7390],['HYBRID C 600 B',7790],['HYBRID C 900 W',9590],['HYBRID C 900 B',9990]]},
-];
+// Ціни — у prices.json поруч (єдине джерело; його ж читає ШІ-помічник на hybro.ua).
+// Щоб змінити ціну, редагуйте prices.json. Тут він перетворюється у {key,title,sub,rows:[[назва,ціна]]}.
+let sections=[];
 
 // ═══ СТАН ═══
 let qty={};            // 'si-ri' -> кількість
@@ -318,6 +303,15 @@ function copyOrder(){
 }
 
 render();
+fetch('prices.json',{cache:'no-cache'})
+  .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(data=>{
+    sections=data.sections.map(sec=>({key:sec.key,title:sec.title,sub:sec.description,rows:sec.items.map(i=>[i.name,i.price])}));
+    render();
+  })
+  .catch(()=>{
+    document.getElementById('content').innerHTML='<div class="section-sub">Не вдалося завантажити ціни. Оновіть сторінку.</div>';
+  });
 </script>
 </body>
 </html>
