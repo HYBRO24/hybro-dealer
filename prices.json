@@ -69,7 +69,7 @@
     {
       "key": "2m",
       "title": "HYBRO 2M",
-      "description": "470×900×8 мм · Сатинове скло",
+      "description": "470×900×8 мм · HYBRO S — сатинове скло, HYBRO — глянцеве скло",
       "items": [
         {
           "name": "HYBRO S 2M BS",
@@ -94,6 +94,14 @@
         {
           "name": "HYBRO S 2M GB",
           "price": 16590
+        },
+        {
+          "name": "HYBRO 2M WS",
+          "price": 14990
+        },
+        {
+          "name": "HYBRO 2M WB",
+          "price": 15490
         }
       ]
     },
